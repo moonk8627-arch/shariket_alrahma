@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>شركة الرحمة</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+    font-family:'Cairo',sans-serif;
+    background:url('https://i.ibb.co/gFryXC6W/resized-original-card-1.png') no-repeat center/cover;
+    background-attachment:fixed;
+    min-height:100vh;
+    color:#fff;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+}
+
+/* Container */
+.container{
+    position:relative;
+    z-index:2;
+    text-align:center;
+    width:90%;
+    max-width:420px;
+    margin:auto;
+    padding:40px 0;
+}
+
+/* Logo */
+.logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.logo svg{
+    width:40px;
+    height:40px;
+}
+
+.logo-text{
+    font-size:26px;
+    font-weight:bold;
+    color:gold;
+}
+
+/* Subtitle */
+.subtitle{
+    font-size:16px;
+    margin-bottom:5px;
+}
+
+.owner{
+    font-size:14px;
+    opacity:0.9;
+    margin-bottom:20px;
+}
+
+/* Cards Animation 🔥 */
+.card{
+    backdrop-filter:blur(10px);
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,215,0,0.3);
+    padding:18px;
+    border-radius:15px;
+    margin:12px 0;
+
+    opacity:0;
+    transform:translateY(25px);
+    animation:fadeUp 0.6s ease forwards;
+}
+
+.card:nth-of-type(1){animation-delay:0.2s;}
+.card:nth-of-type(2){animation-delay:0.4s;}
+.card:nth-of-type(3){animation-delay:0.6s;}
+.card:nth-of-type(4){animation-delay:0.8s;}
+.card:nth-of-type(5){animation-delay:1s;}
+.card:nth-of-type(6){animation-delay:1.2s;}
+
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.card:hover{
+    transform:translateY(-3px);
+    box-shadow:0 0 12px rgba(255,215,0,0.3);
+}
+
+/* Buttons */
+a{
+    display:block;
+    margin:6px 0;
+    padding:10px;
+    border-radius:20px;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.whatsapp{background:#25D366;color:#fff;}
+.call{background:gold;color:#000;}
+.map{
+    background:#ffb300;
+    color:#000;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+a:hover{
+    opacity:0.9;
+}
+
+/* QR */
+canvas{
+    margin-top:15px;
+    width:170px !important;
+    height:170px !important;
+    background:#fff;
+    padding:8px;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">
+<svg viewBox="0 0 24 24" fill="gold">
+<path d="M3 3h18v6H3zM3 10h18v11H3z"/>
+</svg>
+<div class="logo-text">شركة الرحمة</div>
+</div>
+
+<p class="subtitle">لتجارة جميع أنواع الورق والكرتون</p>
+<p class="owner">إدارة الحاج ثروت وأولاده</p>
+
+<div class="card">
+    <p>الحاج ثروت</p>
+    <p>01227832340</p>
+    <a class="whatsapp" href="https://wa.me/201227832340">واتساب</a>
+    <a class="call" href="tel:+201227832340">اتصال</a>
+</div>
+
+<div class="card">
+    <p> المعلم/محمد ثروت</p>
+    <p>01275372149</p>
+    <a class="whatsapp" href="https://wa.me/201275372149">واتساب</a>
+    <a class="call" href="tel:+201275372149">اتصال</a>
+</div>
+
+<div class="card">
+    <p>الاستاذ/أحمد ثروت</p>
+    <p>01270685267</p>
+    <a class="whatsapp" href="https://wa.me/201270685267">واتساب</a>
+    <a class="call" href="tel:+201270685267">اتصال</a>
+</div>
+
+<!-- الجديد 🔥 -->
+<div class="card">
+    <p>الاستاذ/محمود ثروت</p>
+    <p>01205118598</p>
+    <a class="whatsapp" href="https://wa.me/201205118598">واتساب</a>
+    <a class="call" href="tel:+201205118598">اتصال</a>
+</div>
+
+<div class="card">
+    <p>الاستاذ/عبدالرحمن ثروت</p>
+    <p>01271774830</p>
+    <a class="whatsapp" href="https://wa.me/201271774830">واتساب</a>
+    <a class="call" href="tel:+201271774830">اتصال</a>
+</div>
+
+<div class="card">
+    <p>المعلم/عبدالله ثروت</p>
+    <p>01204384239</p>
+    <a class="whatsapp" href="https://wa.me/201204384239">واتساب</a>
+    <a class="call" href="tel:+201204384239">اتصال</a>
+</div>
+
+<a class="map" href="https://maps.app.goo.gl/LfGVRXFrVPv1sFtj7?g_st=aw" target="_blank">
+📍 الموقع على الخريطة
+</a>
+
+<h3>امسح الكود</h3>
+<canvas id="qr"></canvas>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrcode/build/qrcode.min.js"></script>
+<script>
+QRCode.toCanvas(document.getElementById('qr'), window.location.href, {width:170});
+</script>
+
+</body>
+</html>
